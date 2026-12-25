@@ -1,0 +1,3 @@
+Fotos .jpg: collares.jpg, anillos.jpg, pulseras.jpg, yape-qr.jpg
+Aretes por año: aretes-2027-1.jpg hasta aretes-2027-4.jpg (cambia el año cada enero)
+1=Gota 2=Boton 3=Argolla 4=Perla
